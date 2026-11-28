@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3755-find-maximum-balanced-xor-subarray-length](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3755-find-maximum-balanced-xor-subarray-length) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3731-find-missing-elements) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3755-find-maximum-balanced-xor-subarray-length](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3755-find-maximum-balanced-xor-subarray-length) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## Sorting
 |  |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3364-minimum-positive-sum-subarray) |
+| [3755-find-maximum-balanced-xor-subarray-length](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3755-find-maximum-balanced-xor-subarray-length) |
 | [3903-smallest-stable-index-i](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3903-smallest-stable-index-i) |
 ## Two Pointers
 |  |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+| [3755-find-maximum-balanced-xor-subarray-length](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3755-find-maximum-balanced-xor-subarray-length) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Anurag-2207/Leetcode_Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bracket Sequences
 |  |
